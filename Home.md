@@ -1,0 +1,30 @@
+# Project-1-Part-2
+
+CS 651 Project 1 Part 2 Group 3
+
+YouTube Video Link: https://youtu.be/Ki_fxb_VrNk
+
+## To build Docker container
+
+Build:
+`docker build -t project1part2group3 .`
+Tag:
+`docker tag project1part2group3 iaziz11/project1part2group3`
+Login:
+`docker login`
+Push:
+`docker push iaziz11/project1part2group3:latest`
+
+![docker_image](https://github.com/user-attachments/assets/b29c2ba0-b0ca-4502-bf63-d4ad31c50e55)
+
+## EC2 Instance
+![ec2](https://github.com/user-attachments/assets/e050850c-1fb1-449d-ade2-56c5cd6c8ddc)
+
+## Pull and run Docker container from EC2 console
+
+Pull:
+`docker pull iaziz11/project1part2group3:latest`
+
+Run:
+`docker run -d -p 80:80 iaziz11/project1part2group3:latest`
+
