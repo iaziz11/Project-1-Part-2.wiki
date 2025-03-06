@@ -6,7 +6,7 @@ YouTube Video Link: https://youtu.be/Ki_fxb_VrNk
 
 ## To build Docker container
 
-Build:
+Build:<br />
 `docker build -t project1part2group3 .` <br />
 Tag: <br />
 `docker tag project1part2group3 iaziz11/project1part2group3`<br />
@@ -22,9 +22,9 @@ Push:<br />
 
 ## Pull and run Docker container from EC2 console
 
-Pull:
-`docker pull iaziz11/project1part2group3:latest`
+Pull:<br />
+`docker pull iaziz11/project1part2group3:latest`<br />
 
-Run:
-`docker run -d -p 80:80 iaziz11/project1part2group3:latest`
+Run:<br />
+`docker run -d -p 80:80 iaziz11/project1part2group3:latest`<br />
 
