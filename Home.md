@@ -3,6 +3,9 @@
 CS 651 Project 1 Part 2 Group 3
 
 YouTube Video Link: https://youtu.be/Ki_fxb_VrNk
+Special Issues Part 1 and 2: 
+[Special Issues #1 and #2 Part 2.pdf](https://github.com/user-attachments/files/19100666/Special.Issues.1.and.2.Part.2.pdf)
+
 
 ## To build Docker container
 
