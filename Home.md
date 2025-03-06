@@ -7,13 +7,13 @@ YouTube Video Link: https://youtu.be/Ki_fxb_VrNk
 ## To build Docker container
 
 Build:
-`docker build -t project1part2group3 .`
-Tag:
-`docker tag project1part2group3 iaziz11/project1part2group3`
-Login:
-`docker login`
-Push:
-`docker push iaziz11/project1part2group3:latest`
+`docker build -t project1part2group3 .` <br />
+Tag: <br />
+`docker tag project1part2group3 iaziz11/project1part2group3`<br />
+Login:<br />
+`docker login`<br />
+Push:<br />
+`docker push iaziz11/project1part2group3:latest`<br />
 
 ![docker_image](https://github.com/user-attachments/assets/b29c2ba0-b0ca-4502-bf63-d4ad31c50e55)
 
